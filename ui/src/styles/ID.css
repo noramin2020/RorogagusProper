@@ -1,0 +1,454 @@
+/* =========================
+   MAIN ID CONTAINER
+   ========================= */
+.IDcontainer {
+  width: 3.375in;    /* standard ID width */
+  height: 2.125in;   /* standard ID height */
+  background: #fff;
+  position: relative;
+  font-family: 'Arial', sans-serif;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.3);
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* =========================
+   FRONT BACKGROUND (with stripes)
+   ========================= */
+.IDcontainer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, #d9d9d9 30%, #000 60%, #e60000 80%);
+  opacity: 0.2;
+  z-index: 0;
+}
+
+/* =========================
+   HEADER
+   ========================= */
+.IDheader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2px 6px;
+  border-bottom: 1px solid #0033cc;
+  z-index: 2;
+  background: transparent;
+}
+
+.IDheader img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+}
+
+.IDheader-content {
+  flex-grow: 1;
+  text-align: center;
+  line-height: 1.2;
+}
+
+.IDheader-content h1,
+.IDheader-content h2, 
+.IDheader-content h3, 
+.IDheader-content h4
+ {
+  font-size:7px;
+  font-weight: bold;
+  margin: 0;
+}
+.IDheader-content h5 {
+  font-size: 7px;
+  font-weight: bold;
+  margin: 0;
+}
+
+
+.IDheader-content h6 {
+  font-size: 8px;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* =========================
+   BLUE BAR TITLE
+   ========================= */
+.IDbluebar {
+  background: #0033cc;
+  color: white;
+  font-size: 10px;
+  font-weight: bold;
+  text-align: center;
+  padding: 2px;
+  z-index: 2;
+}
+
+/* =========================
+   CONTENT
+   ========================= */
+.IDcontent {
+  display: flex;
+  flex: 1;
+  padding: 4px;
+  position: relative;
+  z-index: 2;
+  margin: 2px 0 0 10px;
+}
+
+
+.IDpicture {
+  width: 35%;
+  text-align: center;
+  position: relative;
+}
+
+.IDpicture .pic img {
+  width: 70px;
+  height: 80px;
+  object-fit: cover;
+  border: 1px solid #000;
+  margin: 2px auto;
+}
+
+.IDpicture .seal img {
+  width: 45px;
+  height: 45px;
+  opacity: 0.4;
+  position: absolute;
+  bottom: 10px;
+  left: 85%;
+  transform: translateX(-50%);
+  
+}
+
+.IDpicture h1 {
+  font-size: 5px;
+  margin: 20px 0 1px 0;        /* top 10px, bottom 1px */
+  font-weight: normal;
+  font-style: italic;
+  border-top: .5px solid black; /* thin border */
+  width: 65%;                  /* half the width */
+  margin-left: auto;           /* center horizontally */
+  margin-right: auto;          /* center horizontally */
+}
+
+
+
+.IDcontentname {
+  width: 65%;
+
+}
+
+.IDcontentname h1,
+.IDcontentname h2,
+.IDcontentname h3,
+.IDcontentname h4,
+.IDcontentname h5,
+.IDcontentname h6 {
+  font-size: 9px;
+  margin: 1px 0;
+  font-weight: bold;
+  line-height: 1.7;
+  margin: 2px 0 0 -10px;
+}
+
+.IDcontentname .value {
+  font-weight: normal; /* fetched values normal */
+}
+
+/* =========================
+   FOOTER SIGNATURE
+   ========================= */
+.IDfooter {
+  text-align: center;
+  font-size: 7px;
+  margin-top: auto;
+  z-index: 2;
+}
+
+/* =========================
+   QR CODE
+   ========================= */
+
+
+.rotated-barcode {
+  transform: rotate(270deg);
+  transform-origin: center;
+}
+.rotated-barcode {
+  transform: rotate(-270deg);
+  transform-origin: center;
+}
+
+.IDBAR svg {
+  width: 55px !important;
+  height: 55px !important;
+}
+/* QR positions */
+.IDBAR{
+  position: absolute;
+      bottom: 50px;
+    right: 283px;
+}
+
+.IDQR svg {
+  width: 55px !important;
+  height: 55px !important;
+}
+/* QR positions */
+.IDQR{
+  position: absolute;
+      bottom: 0px;
+    right: 0px;
+}
+
+/* Blue bar under header */
+.IDbluebar {
+  background: #0033cc00;   /* transparent background */
+  color: #0033cc;
+  font-size: 9px;
+  font-weight: bold;
+  text-align: center;
+  padding: 2px 0;
+  position: relative;
+  z-index: 2;
+  /* ✅ Border only on top & bottom */
+  border-top: 2px solid transparent;
+  border-bottom: 1px solid #0033cc;
+}
+
+
+.IDbluebar .resident-type {
+  font-size: 8px;
+  font-style: italic;
+  margin-top: 2px;
+}
+.IDblue {
+  color: white;
+  padding: 2px 0;
+  position: relative;
+  z-index: 2;
+  height: 5px;          /* 🔹 increased so gradient is visible */
+  width: 50%;            /* 🔹 wider bar */
+  border-radius: 0 0 8px 0;
+  display: flex;
+  align-items: center;
+}
+.IDblue h1 {
+  font-size: 6px;
+  font-weight: normal;
+  margin-left: 10px;
+  font-style: italic;
+}
+
+
+
+
+.back-qr {
+  float: right;
+    margin-right: 215px;
+    margin-bottom: 90px;
+}
+.IDQR svg {
+    width: 100px !important;
+    height: 100px !important;
+}
+
+/* Back stripes */
+.IDback::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, #d9d9d9 40%, #000 70%, #e60000 90%);
+  opacity: 0.2;
+  z-index: 0;
+}
+
+
+.IDcontent {
+  display: flex;
+  flex: 1;
+  padding: 4px;
+  position: relative;
+  z-index: 2;
+  margin: 2px 0 0 10px;
+}
+
+
+.emergency 
+{
+  margin-top: 15px;
+}
+.emergency h1,
+.emergency h2,
+.emergency h3,
+.emergency h4
+{
+font-size: 9px;
+  margin: 1px 0;
+  font-weight: normal;
+  line-height: 1.7;
+  margin: 2px 0 0 120px;
+}
+.emergency h1{
+  font-weight: bold;
+  text-align: center;
+}
+.certify{
+margin-top: 40px;
+
+}
+
+.certify h1{
+font-size: 9px;
+  margin: 1px 0;
+  font-weight: normal;
+  line-height: 1.7;
+  margin: 2px 0 0 10px;
+
+}
+
+.chairman h1{
+font-size: 9px;
+  margin: 1px 0;
+  font-weight: normal;
+  line-height: 1.7;
+   text-align: center;
+   margin-bottom: -5px;
+
+
+
+}
+.chairman h2{
+font-size: 9px;
+  margin: 1px 0;
+  font-weight: bold;
+  line-height: 1.7;
+   text-align: center;
+
+
+}
+
+.chairman{
+  margin-top: 20px;
+}
+
+ .IDcert-wrapper .input-group {  
+  width: 3.375in;    /* standard ID width */
+  height: auto;   /* standard ID height */
+  background: #cfcfd4;
+  position: relative;
+  font-family: 'Arial', sans-serif;
+  overflow: hidden;
+  border-radius: 8px;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+@media (max-width: 768px) {
+ .main-content {
+    margin-left: 250px;
+    padding-top: 20px;
+    width: 90%;      /* responsive width */
+    max-width: 600px; /* optional limit */
+  }
+    .cert-wrapper {
+        flex-direction: column;
+        align-items: center;
+        gap: 0px;
+        /* margin-left: -100px; */
+    }
+   .IDcert-wrapper .input-group {  
+   width: 3.375in;    /* standard ID width */
+  height: auto;   /* standard ID height */
+  background: #cfcfd4;
+  position: relative;
+  font-family: 'Arial', sans-serif;
+  overflow: hidden;
+  border-radius: 8px;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.input-group button,
+.input-group input {
+  width: 50%;
+  margin-bottom: 10px;
+  
+}
+}
+@media (max-width: 480px) {
+  .main-content {
+    margin: 0 auto;         /* center */
+    padding: 60px 10px 0;   /* keep padding but balanced */
+    width: 95%;             /* nearly full width */
+    max-width: 100%;        /* allow it to stretch fully */
+  }
+  .IDcert-wrapper {
+        flex-direction: column;
+        align-items: center;
+        gap: 0px;
+        margin-left: 0px;
+    }
+    .input-group h2 {
+        margin-bottom: 10px;
+        text-align: center;
+        width: 100%;
+    }
+   .IDcert-wrapper .input-group {  
+   width: 3.375in;    /* standard ID width */
+  height: auto;   /* standard ID height */
+  background: #cfcfd4;
+  position: relative;
+  font-family: 'Arial', sans-serif;
+  overflow: hidden;
+  border-radius: 8px;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+}
+.input-group button,
+.input-group input {
+  width: 50%;
+  margin-bottom: 10px;
+}
+body.dark-mode .IDcert-wrapper .input-group {
+     width: 3.375in;    /* standard ID width */
+  height: auto;   /* standard ID height */
+  background: #000000;
+  position: relative;
+  font-family: 'Arial', sans-serif;
+  overflow: hidden;
+  border-radius: 8px;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+}
+
+}
+
+body.dark-mode .IDcontainers
+ {
+  color: #000;
+ }
+
+ body.dark-mode .input-group {
+     width: 3.375in;    /* standard ID width */
+  height: auto;   /* standard ID height */
+  background: #000000;
+  position: relative;
+  font-family: 'Arial', sans-serif;
+  overflow: hidden;
+  border-radius: 8px;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}

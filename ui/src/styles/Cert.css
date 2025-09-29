@@ -1,0 +1,804 @@
+/* =========================
+   MAIN CONTAINER
+   ========================= */
+
+   .container {
+  width: 794px;     /* fixed A4 width */
+  height: 1123px;   /* fixed A4 height */
+  background: #fff; /* white background for the cert */
+  position: relative;
+  font-family: 'Times New Roman', serif;
+  overflow: hidden;
+  
+}
+
+
+.container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 0;
+}
+
+/* =========================
+   BASE CONTENT
+   ========================= */
+.content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 85%;
+  height: 100%;
+  z-index: 1;
+  text-align: center;
+  padding: 0 40px;
+  font-family: 'Times New Roman', serif;
+}
+
+/* Generic heading reset inside content */
+.content h1,
+.content h2,
+.content h3,
+.content h4,
+.content h5,
+.content h6 {
+  font-family: 'Times New Roman', serif;
+  font-size: 16px;
+  font-weight: normal;
+  text-align: justify;
+  line-height: 2;
+  margin-left: 50px;
+}
+p {
+    margin-top: -75px;
+}
+
+/* =========================
+   INDIGENCY CERTIFICATE
+   ========================= */
+.indigency-cert h1 { margin-top: 0; }
+.indigency-cert h2,
+.indigency-cert h4,
+.indigency-cert h6 { margin-top: -5px; text-indent: 2em; }
+.indigency-cert h3 { text-indent: 2em;     margin-top: 30px; }
+.indigency-cert h5 { margin-top: 0;    margin-left: 85px; }
+
+/* =========================
+   ATTESTATION CERTIFICATE
+   ========================= */
+.attestation-cert h1 { margin-top: 0; }
+.attestation-cert h2,
+.attestation-cert h6 { margin-top: -5px; text-indent: 2em; line-height: 1.5; }
+.attestation-cert h3 { text-indent: 2em; line-height: 1.5; }
+.attestation-cert h4 { margin-top: 5px; text-indent: 2em; line-height: 1.5; }
+.attestation-cert h5 { text-indent: 2em; margin-left: 40px; margin-top: -15px; line-height: 1.5;  }
+.attestation-cert h6 { margin-left: 40px; margin-top: -20px; line-height: 1.5; }
+
+/* =========================
+   GENERIC CERTIFICATE
+   ========================= */
+.certificate-cert h1 { margin-top: 0; }
+.certificate-cert h2,
+.certificate-cert h6 { margin-top: -5px; text-indent: 2em; }
+.certificate-cert h3 { text-indent: 2em;  }
+.certificate-cert h5 {margin-top: 0;     margin-left: 85px; }
+.certificate-cert h4 { margin-top: -5px; text-indent: 2em; }
+
+/* =========================
+   OTHER CERTIFICATE
+   ========================= */
+.others-cert h1 { margin-top: 0; }
+.others-cert h2,
+.others-cert h4,
+.others-cert h6 { margin-top: -5px; text-indent: 2em; }
+.others-cert h3 { text-indent: 2em;     margin-top: 30px; }
+.others-cert h5 { margin-top: 0;    margin-left: 85px; }
+
+/* =========================
+   ISSUER INFO
+   ========================= */
+.issuer-info h1 {
+  margin-top: 10px;
+  margin-left: 60px;
+  font-size: 10px;
+  font-style: italic;
+}
+.issuer-info h2 {
+  margin-top: -15px;
+  margin-left: 100px;
+  font-size: 8px;
+  font-weight: bold;
+  font-style: italic;
+  text-decoration: underline;
+}
+.issuer-info h3 {
+  margin-top: -12px;
+  margin-left: 120px;
+  font-size: 8px;
+}
+.issuer-info h4 {
+  margin-top: -5px;
+  margin-left: 35px;
+  font-size: 8px;
+}
+
+/* =========================
+   HEADER
+   ========================= */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+  margin-top: 20px;
+}
+.header h1,
+.header h2,
+.header h3,
+.header h4,
+.header h5 {
+  margin-top: 5px;
+  text-align: center;
+  line-height: 0.2;
+}
+
+@font-face {
+  font-family: 'Goudy Stout';
+  src: url('../assets/GOUDYSTO.TTF') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.header h6 {
+  margin-top: -20px;
+  margin-left: 40px;
+  text-align: center;
+  font-size: 15px;
+  font-weight: bold;
+  font-family: 'Goudy Stout', sans-serif;
+}
+
+.logo1 img,
+.logo2 img {
+  margin-top: 30px;
+  width: 1in;
+  height: 1in;
+  object-fit: contain;
+}
+.logo1 img { margin-left: 37px; }
+.logo2 img { margin-left: 730px; }
+
+/* =========================
+   CERTIFICATE TITLES
+   ========================= */
+.typecert { 
+  margin-top: 75px;   /* pushes the whole block down */
+}
+.typecert h1 { 
+  margin-top: 75px;   /* pushes the <h1> down inside the block */
+}
+
+.certificatio { 
+  margin-left: 15px;  /* nudges the whole block to the right */
+  margin-top: 40px;   /* pushes it down */
+  margin-bottom: 60px;   /* pushes it down */
+}
+.certificatio h1 { 
+  font-size: 40px; 
+  text-transform: uppercase;
+    /* makes the certificate title large */
+}
+
+/* =========================
+   CHAIRMAN + SIGNATURE
+   ========================= */
+
+/* --- Indigency Certificate --- */
+.indigency-chairman .signature {
+  width: 75px;
+    height: auto;
+    display: block;
+    margin-top: 650px;
+    margin-left: 450px;
+}
+.indigency-chairman h1 {
+  margin-top: -20px;
+  text-align: right;
+  font-style: italic;
+  font-size: .5rem;
+}
+.indigency-chairman h2 {
+  margin-top: 0px;
+  text-align: right;
+  font-weight: bold;
+  text-decoration: underline;
+}
+.indigency-chairman h3 {
+  margin-top: -15px;
+  text-align: right;
+  font-style: italic;
+  margin-right: 80px;
+  margin-bottom: 30px;
+}
+
+/* --- Attestation Certificate --- */
+.attestation-chairman {
+  text-align: right;
+}
+.attestation-chairman .signature {
+  width: 75px;
+    height: auto;
+    display: block;
+    margin-top: 720px;
+    margin-left: 450px;
+}
+.attestation-chairman h1
+{
+  margin-top: -20px;
+  text-align: right;
+  font-style: italic;
+  font-size: .5rem;
+}
+.attestation-chairman h2,
+.attestation-Requestee h2 {
+  margin-top: 0px;
+  text-align: right;
+  font-weight: bold;
+  text-decoration: underline;
+}
+.attestation-chairman h3 {
+  margin-top: -20px;
+  text-align: right;
+  font-style: italic;
+  margin-right: 80px;
+  margin-bottom: 30px;
+}
+.attestation-Requestee h3 {
+  margin-top: -20px;
+  text-align: right;
+  font-style: italic;
+  margin-right: 0px;
+  margin-bottom: 30px;
+}
+.attestation-Requestee{
+   margin-top: -20px;
+} 
+
+/* --- General Certificate --- */
+.certificate-chairman {
+  text-align: right;
+}
+.certificate-chairman .signature {
+  width: 75px;
+    height: auto;
+    display: block;
+    margin-top: 680px;
+    margin-left: 450px;
+}
+.certificate-chairman h1 {
+  margin-top: -20px;
+  text-align: right;
+  font-style: italic;
+  font-size: .5rem;
+}
+.certificate-chairman h2 {
+  margin-top: 0px;
+  text-align: right;
+  font-weight: bold;
+  text-decoration: underline;
+}
+.certificate-chairman h3 {
+  margin-top: -15px;
+  text-align: right;
+  font-style: italic;
+  margin-right: 80px;
+  margin-bottom: 30px;
+}
+
+/* --- Others Certificate --- */
+.others-chairman {
+  text-align: right;
+}
+.others-chairman .signature {
+  width: 75px;
+    height: auto;
+    display: block;
+    margin-top: 595px;
+    margin-left: 450px;
+}
+.others-chairman h1 {
+  margin-top: -20px;
+  text-align: right;
+  font-style: italic;
+  font-size: .5rem;
+}
+.others-chairman h2 {
+  margin-top: 0px;
+  text-align: right;
+  font-weight: bold;
+  text-decoration: underline;;
+}
+.others-chairman h3 {
+  margin-top: -15px;
+  text-align: right;
+  font-style: italic;
+  margin-right: 80px;
+  margin-bottom: 30px;
+}
+/* =========================
+   QR CODES
+   ========================= */
+
+/* --- Indigency QR --- */
+.indigency-qrcode {
+  margin-top: -50px;
+  text-align: left;
+  margin-left: 50px;
+}
+.indigency-qrcode h3 {
+  font-weight: normal;
+  margin-left: -30px;
+  font-size: 8px;
+  font-style: italic;
+  margin-bottom: 8px;
+}
+.indigency-qrcode h4 {
+  font-weight: normal;
+  margin-left: -15px;
+  font-size: 10px;
+  font-style: italic;
+  margin-bottom: 8px;
+}
+.indigency-qrcode h5 {
+   font-weight: normal;
+  color: red;
+  margin-left: 3px;
+  font-size: 10px;
+  font-style: italic;
+  margin-bottom: 8px;
+  margin-top: -5px;
+}
+
+/* --- Attestation QR --- */
+.attestation-qrcode {
+  margin-top: -50px;
+  text-align: left;
+  margin-left: 50px;
+}
+.attestation-qrcode h3 {
+  font-weight: normal;
+  margin-left: -30px;
+  font-size: 8px;
+  font-style: italic;
+  margin-bottom: 8px;
+}
+.attestation-qrcode h4 {
+  font-weight: normal;
+  margin-left: -15px;
+  font-size: 10px;
+  font-style: italic;
+  margin-bottom: 8px;
+}
+
+.attestation-qrcode h5 {
+  font-weight: normal;
+  color: red;
+  margin-left: 3px;
+  font-size: 10px;
+  font-style: italic;
+  margin-bottom: 8px;
+  margin-top: -5px;
+}
+
+/* --- General Certificate QR --- */
+.certificate-qrcode {
+margin-top: -50px;
+  text-align: left;
+  margin-left: 50px;
+}
+.certificate-qrcode h3 {
+  font-weight: normal;
+  margin-left: -30px;
+  font-size: 8px;
+  font-style: italic;
+  margin-bottom: 8px;
+}
+
+.certificate-qrcode h4 {
+  font-weight: normal;
+  margin-left: -15px;
+  font-size: 10px;
+  font-style: italic;
+  margin-bottom: 8px;
+}
+.certificate-qrcode h5 {
+   font-weight: normal;
+  color: red;
+  margin-left: 3px;
+  font-size: 10px;
+  font-style: italic;
+  margin-bottom: 8px;
+  margin-top: -5px;
+}
+
+/* --- Others Certificate QR --- */
+.others-qrcode {
+  margin-top: -50px;
+  text-align: left;
+  margin-left: 50px;
+}
+.others-qrcode h3 {
+  font-weight: normal;
+  margin-left: -30px;
+  font-size: 8px;
+  font-style: italic;
+  margin-bottom: 8px;
+}
+.others-qrcode h4 {
+  font-weight: normal;
+  margin-left: -15px;
+  font-size: 10px;
+  font-style: italic;
+  margin-bottom: 8px;
+}
+.others-qrcode h5 {
+   font-weight: normal;
+  color: red;
+  margin-left: 3px;
+  font-size: 10px;
+  font-style: italic;
+  margin-bottom: 8px;
+  margin-top: -5px;
+}
+/* =========================
+   BUTTON
+   ========================= */
+button {
+  background-color: #05038d;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+button:hover { background-color: #04034e; }
+
+/* =========================
+   QR CERTIFICATE LAYOUT
+   ========================= */
+.qr-cert-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0f0f0;
+  padding: 20px;
+}
+.qr-cert-container {
+  position: relative;
+  width: 794px;
+  height: 1123px;
+  font-family: 'Times New Roman', serif;
+  background-color: #fff;
+  padding: 20px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.qr-cert-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+.qr-cert-header-content {
+  margin-left: -30px;
+  margin-top: 20px;
+  flex-grow: 1;
+  text-align: center;
+  line-height: 1px;
+}
+.qr-cert-header-content h1,
+.qr-cert-header-content h2,
+.qr-cert-header-content h3,
+.qr-cert-header-content h4,
+.qr-cert-header-content h5 {
+  font-size: 16px;
+  font-weight: normal;
+  margin-top: 0px;
+  text-align: center;
+  line-height: .3;
+}
+.qr-cert-logo1 img,
+.qr-cert-logo2 img {
+  margin-top: -400px;
+  width: 1in;
+  height: 1in;
+  object-fit: contain;
+}
+.qr-cert-title h1 {
+  font-size: 40px;
+  margin: 20px 0;
+  text-align: center;
+}
+.qr-cert-type h1 { font-size: 24px; margin: 70px 0; }
+.qr-cert-verified {
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #05038d;
+  text-align: center;
+}
+.qr-cert-fields {
+  width: 100%;
+  margin-top: 30px;
+  margin-left: 300px;
+}
+.qr-cert-field { margin-bottom: 10px; }
+.qr-cert-field label {
+  font-weight: bold;
+  display: block;
+}
+.qr-cert-field p {
+  margin: 2px 0;
+  font-size: 16px;
+  line-height: 1.5;
+  text-indent: 2em;
+  text-align: justify;
+}
+.qr-cert-footer {
+  margin-top: auto;
+  font-size: 10px;
+  text-align: center;
+}
+p {
+    margin-top: -40px;
+    margin-left: 85px;
+}
+
+/* ========================= CHAIRMAN SIGNATURE ========================= */
+.chairman h1 {
+  margin-top: 0px;
+  text-align: right;
+  font-weight: bold;
+  text-decoration: underline; 
+}
+
+.chairman h2 {
+    margin-top: -15px;
+    text-align: right;
+    font-style: italic;
+    margin-right: 50px;
+    margin-bottom: 30px;
+}
+
+
+.input {
+ flex: 1 1 250px;      /* smaller base width */
+  max-width: 280px;     /* reduce max width */
+  background-color: #cfcfd4;
+  padding: 12px 16px;   /* slightly less padding */
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin: 0;   
+}
+/* .input h2{
+ h
+} */
+
+.input select,
+.input input {
+  width: 150px;           /* fixed uniform width */
+  height: 38px;           /* fixed uniform height */
+  padding: 8px 12px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box; /* include padding and border in width/height */
+  transition: border-color 0.3s ease;
+}
+
+.input select:focus,
+.input input:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0,123,255,0.5);
+}
+
+.input button {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  min-width: 120px;
+}
+
+.input button:hover {
+  background-color: #0056b3;
+}
+
+.cert-wrapper {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-end;
+  align-content: center;
+  gap: 40px;
+  padding: 20px;
+  max-width: 100%;
+  flex-wrap: wrap; 
+  
+}
+
+/* On small screens (tablet & below) */
+@media (max-width: 900px) {
+  .cert-wrapper { 
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-end;
+  align-content: center;
+  gap: 40px;
+  padding: 20px;
+  max-width: 100%;
+  flex-wrap: wrap; 
+            
+  }
+  .download-btn {
+    margin-top: -700px;
+    display: inline-flex;
+    align-items: center;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 10px;
+    background-color: #dc3545;
+    color: white;
+    transition: background 0.3s ease;
+    width: 50%;
+}
+  
+   .input {
+    flex-direction: column;  /* stack */
+    align-items: stretch;    /* full width */
+    max-width: 100%;
+  }
+
+  .input h2 {
+    margin-bottom: 10px;
+    font-size: 10px;
+    text-align: center;
+    width: 100%;
+  }
+
+  .input select,
+  .input input,
+  .input button {
+    width: 100%;             /* full width */
+  }
+
+  .container {
+    transform: scale(0.6);    /* shrink cert to fit screen */
+    transform-origin: top center;
+  }
+}
+
+
+/* On very small screens (like phones) */
+@media (max-width: 600px) {
+  .container {
+    transform: scale(0.4);    /* shrink more */
+  }
+}
+
+.download-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  background-color: #dc3545; /* red for PDF */
+  color: white;
+  transition: background 0.3s ease;
+}
+
+.download-btn:hover {
+  background-color: #a71d2a;
+}
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  .container, .container * {
+    visibility: visible;
+  }
+
+  .container {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 210mm;   
+    height: 297mm;
+    margin: 0;
+    box-shadow: none;  
+    transform: none !important;
+  }
+
+ 
+  .input,
+  .download-btn,
+  .print-btn,
+  .cert-wrapper > h2 {
+    display: none !important;
+  }
+
+   .input {
+    flex-direction: column; 
+    align-items: stretch;   
+    max-width: 100%;
+  }
+
+  .input h2 {
+    margin-bottom: 10px;
+    text-align: center;
+    width: 100%;
+  }
+
+  .input select,
+  .input input,
+  .input button {
+    width: 100%;            
+  }
+  img {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+}
+body.dark-mode .container,
+body.dark-mode .container * {
+  color: #000 !important; /* always black */
+  background-color: #fff !important; /* optional: keep cert white */
+}
+
+
+body.dark-mode .input {
+ flex: 1 1 250px;      /* smaller base width */
+  max-width: 280px;     /* reduce max width */
+  background-color: #121212;
+  padding: 12px 16px;   /* slightly less padding */
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(255, 255, 255, 0.555);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin: 0;   
+}
+
+body.dark-mode .cert-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 20px;
+  max-width: 100%;
+  flex-wrap: wrap; 
+  
+}
